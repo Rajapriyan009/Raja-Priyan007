@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="metallic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stylish Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-color: #0d0d0d;
+      --text-color: #eff6f3;
+      --accent-color: #b0b0b0;
+      --highlight-color: hsl(180, 85%, 60%);
+      --card-bg: #1a1a1a;
+      --border-flash: #00FFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: content-box;
+      width:100%;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: left;
+      padding: 40px 20px 20px;
+      background: linear-gradient(135deg, #2e2e2e, #4f4f4f);
+      color: var(--highlight-color);
+      border-bottom: 2px solid var(--border-flash);
+      box-shadow: 0 0 15px var(--border-flash);
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid var(--border-flash);
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: var(--card-bg);
+      padding: 10px 0;
+      z-index: 1000;
+    }
+  nav button{
+    background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+      color: var(--accent-color);
+      border: 2px solid transparent;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease, border 0.2s ease-in-out;
+      position: relative;
+   
+    }
+
+    nav button:hover {
+      transform: scale(1.1);
+      border: 2px solid var(--border-flash);
+      animation: flashBorder 1s infinite alternate;
+      color: var(--highlight-color);
+    }
+
+    nav button.active {
+      border: 2px solid var(--border-flash);
+      background-color: #2f2f2f;
+      color: var(--highlight-color);
+    }
+  
+    }
+
+    @keyframes flashBorder {
+      from {
+        border-color: var(--boder-flash);
+        box-shadow: 0 0 8px var(--border-flash);
+      }
+      to {
+        border-color: #00FFFF
+;
+        box-shadow: 0 0 12px #d106dc;
+        box-shadow: 10px 5px 5px rgb(22, 143, 199);
+      }
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .section {
+      display: none;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 25px;
+      border-left: 1rem solid; var(--border-flash);
+      border-radius: 8px;
+      margin-bottom: 30px;
+      box-shadow: 10px 5px 5px;rgba(103, 246, 246, 0.2);
+    }
+
+    .card ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    a {
+      color: var(--border-flash);
+    }
+
+    footer {
+      text-align: center;       border-left: 1rem solid;
+      padding: 20px;
+      background: #1a1a1a;
+      color: #777;
+      --border-flash: #00ffff;
+      border-left: 0.5rem solid #; var(--border-flash);border-left-color: rgb(170 50 220 / 0.6);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="pic1.jpg" alt="Profile Picture" />
+    <h1>[NAVEEN]</h1>
+  
+    <p style="color :#F5F5F5;">Blockchain develober|HISAC</p>
+    <p style="color:#F5F5F5;">Web3 | Traveler | Tech Explorer|pet lover</p>
+
+  </header>
+
+  <nav>
+    <button onclick="showSection('about')" class="active">About</button>
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('certificates')">Certificates</button>
+    <button onclick="showSection('hobbies')">Hobbies</button>
+    <button onclick="showSection('Education')">Education</button> 
+    <button onclick="showSection('contact')">contact</button>
+   </nav>
+
+  <main class="container">
+    <section id="about" class="section active">
+      <div class="card">
+        <h2><p style="color:#C5B358;">About Me</h2>
+        <p>Hello! I'm Naveen, a creative full-stack developer passionate about delivering modern web experiences. With a keen eye for detail and a love for clean code, I strive to combine aesthetics with functionality in every project.
+          and i love to travell and explore new places and meet new people and learn new things and cultures.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="card">
+        <h2><p style="color:#C5B358 ;">Skills</h2>
+        <ol>
+          <li><h4><b>HTML5</b></h4><br>
+            <p> <p style="color: hwb(68 2% 1%);">I HAVE COMPLETDE MY HTML COURSE AND WELL KNOW PERSON HTML.</p>
+          </li><br>
+          
+          <li><h4><b>critical thinking</b></h4><br>
+            <P><p style="color: hwb(68 2% 1%);">CRITICAL THINKING ARE ONE MY WEEKNESS AFTER THE SCHOOL I LEARNED ABOUT THE SOCITY SO I WAS LEARN MYSELF CRITICALY </P>
+          </li><br>
+          <li><h4><b>video editing</b></h4><br>
+            <P><p style="color: hwb(68 2% 1%);">IN MY VIDEO EDDITING KNOWLADGE IS NOT WELL KNOW BUT I KNOW WHAT IS WHAT.</P>
+          </li><br>
+          <li><h4><b>Git, GitHub</b></h4>
+          <p><p style="color: hwb(68 2% 1%);">I HAD USE THE GITHUB .GITHUB IS THE BEST APP FOR SOFTWARE ,IT FIELD BEGINAR STUDENT,BUT IT ALSO HELP FULL FOR WELL KNOWN PERSON.</p>
+          </li><br>
+          <li><h4><b>videgames</b></h4></br>
+            <P><p style="color: hwb(68 2% 1%);">VIDEOGAME ARE MY FAVRIOUT ACTVITY AND IT WAS HELP MY CRITICAL THINKING KNOWLAGE.</P>
+          </li><br>
+        </Ol>
+      </div>
+    </section>
+
+    <section id="certificates" class="section">
+      <div class="card">
+        <h2><p style="color:#C5B358;">Certificates</p></h2>
+        <ol>
+          <li>YOURS FUTURS OF WEB DEVELOBEMENT</li><br>
+        <img src="cer2.jpg" alt="certificate" /><br><br>
+          <li>WEBSITE-TESTING-AND-DEPLOYMENT - IBM</li><br><br>
+          <img src="cer1.png" alt="certificate" />
+          <li>credly certificate </li><br>
+          <img src="cer3.jpg" alt="certificate" />
+        </ol>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section">
+      <div class="card">
+        <h2><p style="color:#C5B358;">Hobbies</p></h2>
+        <nav>
+            <button onclick="showSection('music lesening')"><p style="color: #FFD700;">  music lesening  </p>  </button>
+                <button onclick="showSection('traveling')"><p style="color:#FFD700;">
+traveling</p></button>
+                    <button onclick="showSection('exploring vintage car')"><p style="color:#FFD700;">Exploring the wintage car</p></button>
+                        <button onclick="showSection('watching movies and web series')"><p style="color:#FFD700;">watching movies and web series</p></button>
+                            <button onclick="showSection('explor the new tech')"><p style="color:#FFD700;">explore the new tech</p></button>
+                            </nav>
+        
+      </div>
+    </section>
+
+<section id="music lesening" class="section">
+  <div class="card">
+    <h2>music lesening</h2><br><br>
+    <p style="color:#FFD700;">Laocoön and the medium of time: In his essay, Lessing argues that painting and poetry are fundamentally different.
+       A painting can only depict a single moment in space, while poetry can narrate a sequence of actions over time. Music, like poetry, unfolds in time.
+        This makes it particularly suited for expressing emotion and narrating a story, but not for capturing a static, physical image.</p>
+    </div>
+</section>
+<section id="traveling" class="section">
+  <div class="card">
+    <h2><b>traveling</b></h2><br><br>
+<ol>
+  <li><p style="color:#FFD700;">Traveling broadens your horizons and exposes you to new cultures, languages, and perspectives.</p></li><br>
+  <li><p style="color:#FFD700;">It allows you to step out of your comfort zone, fostering personal growth and adaptability.</p></li><br>
+  <li><p style="color:#FFD700;">Traveling creates lasting memories and experiences that enrich your life.</p></li><br>
+  <li><p style="color:#FFD700;">It can enhance your creativity and problem-solving skills by navigating unfamiliar environments.</p></li><br>
+</ol>
+</div>
+</section>
+<section id="exploring vintage car" class="section">
+  <div class="card">
+ <h2>exploring vintage car</h2><br><br>
+  <p style="color:#FFD700;">Exploring vintage cars is a fascinating hobby that combines history, engineering, and aesthetics. Here are some reasons why people enjoy exploring vintage cars:
+    </p><br>
+    </div>
+    </section>
+    <section id="watching movies and web series" class="section">
+      <div class="card">
+     <h2>watching movies</h2><br><br>
+      <p style="color:#FFD700;">Watching movies and web series is a popular pastime that offers numerous benefits, including entertainment, education, and social connection. Here are some reasons why people enjoy watching movies and web series:
+        </p><br>
+        </div>
+        </section>
+        <section id="explor the new tech" class="section">
+          <div class="card">
+         <h2>explor the new tech</h2><br><br>
+          <p style="color:#FFD700;">Exploring new technology is an exciting and rewarding endeavor that can lead to personal growth, professional development, and a deeper understanding of the world around us. Here are some reasons why exploring new tech is beneficial:
+            </p><br>
+            </div>
+            </section>
+
+
+<section id="contact" class="section">
+<div class="card">
+  <h2><p style="color:#C5B358;">contact</p></h2>
+          <p>Email: <a href="rajapriyanthangarasu2006@gmail.com">rajapriyanthangarasu2006@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/Rajapriyan009" target="_blank">https://github.com/Rajapriyan009</a></p>
+      </div>
+    </section>
+
+    <section id="Education" class="section">
+      <div class="card">
+        <h2> <p style="color:#C5B358;">Education</p></h2>
+        <nav>
+           <button onclick="showSection('college')">HINDUSTHAN COLLEGE OF SCIENCE AND COMMERCE</button><br>
+           <button onclick="showSection('school')">Government Boys Higher Secondary School, Kothamangalam
+</button><br>
+</nav>
+    </div>
+    </section>
+    <section id="college" class="section">
+      <div class="card">
+        <h2>HINDUSTHAN COLLEGE OF SCIECNE AND COMMERCE</h2><br><br>
+        <p style="color:#FFD700;">I WAS COMPLETD IN MY COLLEGE AT HINDUSTHAN COLLEGE OF SCIENCE AND COMMERCE,INGUR THIS IS ARTS AND SCIENCE COLLEGE .I AM IN THE PATCH MATE OF 
+          2024-2027.FINALY WE ARE COMPLETED BCA DEGREE.</p>
+        </div>
+    </section>
+
+  <section id="school" class="section">
+    <div class="card">
+      <h2>Government Boys Higher Secondary School, Kothamangalam
+</h2><br><br>
+      <p style="color:#FFD700;"> I was completd my scolling at Government Boys Higher Secondary School, Kothamangalam
+. My school memories are one of the best moments in My life.</p>
+    </div>
+  </section>
+   </main>
+
+  <footer>
+    © 2025 [np's]. All rights reserved.
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+
+      document.querySelectorAll('nav button').forEach(btn => {
+        btn.classList.remove('active');
+      });
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
